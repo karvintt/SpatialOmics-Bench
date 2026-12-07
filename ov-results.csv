@@ -1,0 +1,7 @@
+evaluation,n_bins,model,median_per_protein_spearman,mean_per_protein_mae
+development_validation,2057,Ridge,0.403269,2.875871
+development_validation,2057,MLP,0.542090,2.356450
+development_validation,2057,FC-VAE seed 42,0.519014,2.335629
+previously_inspected_spatial_test,3366,Training mean,,3.476627
+previously_inspected_spatial_test,3366,Ridge,0.455316,3.042994
+previously_inspected_spatial_test,3366,MLP,0.581460,2.504320

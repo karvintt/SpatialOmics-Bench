@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+data/
+artifacts/
+checkpoints/
+*.h5ad
+*.h5
+*.npy
+*.npz
+*.joblib
+*.pt
+*.pth
+*.key
+*.pem
